@@ -1,0 +1,22 @@
+muestra,variable,lotes,faltantes,invalidos,pct_faltantes
+Entrenamiento,Remojo (h),3072,0,0,0.0
+Entrenamiento,Humedad (%),3072,102,2,3.3203125
+Entrenamiento,O₂ (mg/L),3072,64,0,2.0833333333333335
+Entrenamiento,CO₂ (% v/v),3072,64,0,2.0833333333333335
+Entrenamiento,Germinación (h),3072,0,0,0.0
+Entrenamiento,Temp. lecho (°C),3072,102,0,3.3203125
+Entrenamiento,Dispersión (°C),3072,0,0,0.0
+Validación,Remojo (h),768,0,0,0.0
+Validación,Humedad (%),768,25,2,3.2552083333333335
+Validación,O₂ (mg/L),768,16,0,2.0833333333333335
+Validación,CO₂ (% v/v),768,16,0,2.0833333333333335
+Validación,Germinación (h),768,0,0,0.0
+Validación,Temp. lecho (°C),768,25,0,3.2552083333333335
+Validación,Dispersión (°C),768,0,0,0.0
+Reserva,Remojo (h),1536,0,0,0.0
+Reserva,Humedad (%),1536,51,2,3.3203125
+Reserva,O₂ (mg/L),1536,32,0,2.0833333333333335
+Reserva,CO₂ (% v/v),1536,32,0,2.0833333333333335
+Reserva,Germinación (h),1536,0,0,0.0
+Reserva,Temp. lecho (°C),1536,51,0,3.3203125
+Reserva,Dispersión (°C),1536,0,0,0.0

@@ -1,0 +1,4 @@
+nombre,semilla,lotes,altos,proporcion_altos
+Entrenamiento,52021,3072,1005,0.3271484375
+Validación,52022,768,238,0.3098958333333333
+Reserva,52024,1536,513,0.333984375

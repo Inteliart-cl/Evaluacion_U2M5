@@ -1,0 +1,1047 @@
+{
+  "seleccion_sha256": "a9435903ec335d3b2e5b6c44f2d9ddce2661e5d2db20e7da959a2c13bb730ff2",
+  "muestras": [
+    {
+      "nombre": "Entrenamiento",
+      "semilla": 52021,
+      "lotes": 3072,
+      "altos": 1005,
+      "proporcion_altos": 0.3271484375
+    },
+    {
+      "nombre": "Validación",
+      "semilla": 52022,
+      "lotes": 768,
+      "altos": 238,
+      "proporcion_altos": 0.3098958333333333
+    },
+    {
+      "nombre": "Reserva",
+      "semilla": 52024,
+      "lotes": 1536,
+      "altos": 513,
+      "proporcion_altos": 0.333984375
+    }
+  ],
+  "auditoria": [
+    {
+      "muestra": "Entrenamiento",
+      "variable": "Remojo (h)",
+      "lotes": 3072,
+      "faltantes": 0,
+      "invalidos": 0,
+      "pct_faltantes": 0.0
+    },
+    {
+      "muestra": "Entrenamiento",
+      "variable": "Humedad (%)",
+      "lotes": 3072,
+      "faltantes": 102,
+      "invalidos": 2,
+      "pct_faltantes": 3.3203125
+    },
+    {
+      "muestra": "Entrenamiento",
+      "variable": "O₂ (mg/L)",
+      "lotes": 3072,
+      "faltantes": 64,
+      "invalidos": 0,
+      "pct_faltantes": 2.0833333333333335
+    },
+    {
+      "muestra": "Entrenamiento",
+      "variable": "CO₂ (% v/v)",
+      "lotes": 3072,
+      "faltantes": 64,
+      "invalidos": 0,
+      "pct_faltantes": 2.0833333333333335
+    },
+    {
+      "muestra": "Entrenamiento",
+      "variable": "Germinación (h)",
+      "lotes": 3072,
+      "faltantes": 0,
+      "invalidos": 0,
+      "pct_faltantes": 0.0
+    },
+    {
+      "muestra": "Entrenamiento",
+      "variable": "Temp. lecho (°C)",
+      "lotes": 3072,
+      "faltantes": 102,
+      "invalidos": 0,
+      "pct_faltantes": 3.3203125
+    },
+    {
+      "muestra": "Entrenamiento",
+      "variable": "Dispersión (°C)",
+      "lotes": 3072,
+      "faltantes": 0,
+      "invalidos": 0,
+      "pct_faltantes": 0.0
+    },
+    {
+      "muestra": "Validación",
+      "variable": "Remojo (h)",
+      "lotes": 768,
+      "faltantes": 0,
+      "invalidos": 0,
+      "pct_faltantes": 0.0
+    },
+    {
+      "muestra": "Validación",
+      "variable": "Humedad (%)",
+      "lotes": 768,
+      "faltantes": 25,
+      "invalidos": 2,
+      "pct_faltantes": 3.2552083333333335
+    },
+    {
+      "muestra": "Validación",
+      "variable": "O₂ (mg/L)",
+      "lotes": 768,
+      "faltantes": 16,
+      "invalidos": 0,
+      "pct_faltantes": 2.0833333333333335
+    },
+    {
+      "muestra": "Validación",
+      "variable": "CO₂ (% v/v)",
+      "lotes": 768,
+      "faltantes": 16,
+      "invalidos": 0,
+      "pct_faltantes": 2.0833333333333335
+    },
+    {
+      "muestra": "Validación",
+      "variable": "Germinación (h)",
+      "lotes": 768,
+      "faltantes": 0,
+      "invalidos": 0,
+      "pct_faltantes": 0.0
+    },
+    {
+      "muestra": "Validación",
+      "variable": "Temp. lecho (°C)",
+      "lotes": 768,
+      "faltantes": 25,
+      "invalidos": 0,
+      "pct_faltantes": 3.2552083333333335
+    },
+    {
+      "muestra": "Validación",
+      "variable": "Dispersión (°C)",
+      "lotes": 768,
+      "faltantes": 0,
+      "invalidos": 0,
+      "pct_faltantes": 0.0
+    },
+    {
+      "muestra": "Reserva",
+      "variable": "Remojo (h)",
+      "lotes": 1536,
+      "faltantes": 0,
+      "invalidos": 0,
+      "pct_faltantes": 0.0
+    },
+    {
+      "muestra": "Reserva",
+      "variable": "Humedad (%)",
+      "lotes": 1536,
+      "faltantes": 51,
+      "invalidos": 2,
+      "pct_faltantes": 3.3203125
+    },
+    {
+      "muestra": "Reserva",
+      "variable": "O₂ (mg/L)",
+      "lotes": 1536,
+      "faltantes": 32,
+      "invalidos": 0,
+      "pct_faltantes": 2.0833333333333335
+    },
+    {
+      "muestra": "Reserva",
+      "variable": "CO₂ (% v/v)",
+      "lotes": 1536,
+      "faltantes": 32,
+      "invalidos": 0,
+      "pct_faltantes": 2.0833333333333335
+    },
+    {
+      "muestra": "Reserva",
+      "variable": "Germinación (h)",
+      "lotes": 1536,
+      "faltantes": 0,
+      "invalidos": 0,
+      "pct_faltantes": 0.0
+    },
+    {
+      "muestra": "Reserva",
+      "variable": "Temp. lecho (°C)",
+      "lotes": 1536,
+      "faltantes": 51,
+      "invalidos": 0,
+      "pct_faltantes": 3.3203125
+    },
+    {
+      "muestra": "Reserva",
+      "variable": "Dispersión (°C)",
+      "lotes": 1536,
+      "faltantes": 0,
+      "invalidos": 0,
+      "pct_faltantes": 0.0
+    }
+  ],
+  "eda": [
+    {
+      "variable": "Remojo (h)",
+      "validos": 3072,
+      "faltantes": 0,
+      "invalidos": 0,
+      "media": 39.922200292968746,
+      "desv_est": 2.6632654169881786,
+      "min": 30.4464,
+      "Q1": 38.17035,
+      "mediana": 39.89615,
+      "Q3": 41.67565,
+      "max": 49.5538,
+      "atipicos": 26,
+      "pct_faltantes": 0.0
+    },
+    {
+      "variable": "Humedad (%)",
+      "validos": 2968,
+      "faltantes": 102,
+      "invalidos": 2,
+      "media": 44.027800707547165,
+      "desv_est": 0.9685193027715503,
+      "min": 40.6803,
+      "Q1": 43.359300000000005,
+      "mediana": 43.9752,
+      "Q3": 44.687925,
+      "max": 47.5567,
+      "atipicos": 11,
+      "pct_faltantes": 3.3203125
+    },
+    {
+      "variable": "O₂ (mg/L)",
+      "validos": 3008,
+      "faltantes": 64,
+      "invalidos": 0,
+      "media": 5.173364328457446,
+      "desv_est": 1.1554624251428551,
+      "min": 1.2691,
+      "Q1": 4.38485,
+      "mediana": 5.18185,
+      "Q3": 5.95785,
+      "max": 8.5,
+      "atipicos": 23,
+      "pct_faltantes": 2.0833333333333335
+    },
+    {
+      "variable": "CO₂ (% v/v)",
+      "validos": 3008,
+      "faltantes": 64,
+      "invalidos": 0,
+      "media": 0.29972483377659576,
+      "desv_est": 0.11985294167093086,
+      "min": 0.04,
+      "Q1": 0.21545,
+      "mediana": 0.2989,
+      "Q3": 0.38215,
+      "max": 0.6763,
+      "atipicos": 8,
+      "pct_faltantes": 2.0833333333333335
+    },
+    {
+      "variable": "Germinación (h)",
+      "validos": 3072,
+      "faltantes": 0,
+      "invalidos": 0,
+      "media": 95.90559573567708,
+      "desv_est": 4.466238113254807,
+      "min": 79.7026,
+      "Q1": 92.884075,
+      "mediana": 95.87575,
+      "Q3": 98.91055,
+      "max": 110.8368,
+      "atipicos": 19,
+      "pct_faltantes": 0.0
+    },
+    {
+      "variable": "Temp. lecho (°C)",
+      "validos": 2970,
+      "faltantes": 102,
+      "invalidos": 0,
+      "media": 16.009350269360272,
+      "desv_est": 0.6391773126901951,
+      "min": 14.0,
+      "Q1": 15.586324999999999,
+      "mediana": 16.009500000000003,
+      "Q3": 16.447575,
+      "max": 18.0,
+      "atipicos": 23,
+      "pct_faltantes": 3.3203125
+    },
+    {
+      "variable": "Dispersión (°C)",
+      "validos": 3072,
+      "faltantes": 0,
+      "invalidos": 0,
+      "media": 1.5501999348958335,
+      "desv_est": 0.423705117025294,
+      "min": 0.5482,
+      "Q1": 1.2526,
+      "mediana": 1.4906,
+      "Q3": 1.787425,
+      "max": 4.4224,
+      "atipicos": 62,
+      "pct_faltantes": 0.0
+    },
+    {
+      "variable": "Viscosidad (cP)",
+      "validos": 3072,
+      "faltantes": 0,
+      "invalidos": 0,
+      "media": 1.5803978841145832,
+      "desv_est": 0.04251980723432477,
+      "min": 1.4383,
+      "Q1": 1.5512,
+      "mediana": 1.5792,
+      "Q3": 1.608725,
+      "max": 1.7272,
+      "atipicos": 26,
+      "pct_faltantes": 0.0
+    }
+  ],
+  "correlaciones": [
+    {
+      "variable": "Remojo (h)",
+      "pares": 3072,
+      "r": 0.1618684840441152
+    },
+    {
+      "variable": "Humedad (%)",
+      "pares": 2968,
+      "r": -0.5398290221791249
+    },
+    {
+      "variable": "O₂ (mg/L)",
+      "pares": 3008,
+      "r": -0.20414034585289761
+    },
+    {
+      "variable": "CO₂ (% v/v)",
+      "pares": 3008,
+      "r": 0.10481709922697297
+    },
+    {
+      "variable": "Germinación (h)",
+      "pares": 3072,
+      "r": 0.00963197243785152
+    },
+    {
+      "variable": "Temp. lecho (°C)",
+      "pares": 2970,
+      "r": -0.0025857130100405894
+    },
+    {
+      "variable": "Dispersión (°C)",
+      "pares": 3072,
+      "r": 0.4178640977231982
+    }
+  ],
+  "graficos_eda": {
+    "r_humedad_viscosidad": -0.5398290221791248,
+    "r_temperatura_viscosidad": -0.00258571301004059,
+    "r_humedad_remojo": -0.48613859888926353,
+    "vertice_termico_C": 16.007904517204427
+  },
+  "r_humedad_germinacion": -0.36657672824294235,
+  "vertice_termico": 16.007904517204427,
+  "arquitectura": [
+    {
+      "capa": "densa_1",
+      "tipo": "Dense",
+      "salida": 32,
+      "parametros": 256
+    },
+    {
+      "capa": "relu_1",
+      "tipo": "ReLU",
+      "salida": 32,
+      "parametros": 0
+    },
+    {
+      "capa": "dropout_1",
+      "tipo": "Dropout",
+      "salida": 32,
+      "parametros": 0
+    },
+    {
+      "capa": "densa_2",
+      "tipo": "Dense",
+      "salida": 16,
+      "parametros": 528
+    },
+    {
+      "capa": "relu_2",
+      "tipo": "ReLU",
+      "salida": 16,
+      "parametros": 0
+    },
+    {
+      "capa": "dropout_2",
+      "tipo": "Dropout",
+      "salida": 16,
+      "parametros": 0
+    },
+    {
+      "capa": "salida",
+      "tipo": "Dense",
+      "salida": 1,
+      "parametros": 17
+    }
+  ],
+  "parametros_entrenables": 801,
+  "validacion_fija": [
+    {
+      "configuracion": "Base",
+      "semilla": 2026,
+      "epocas": 80,
+      "epoca_usada": 80,
+      "segundos": 12.124845400103368,
+      "n": 768,
+      "altos": 238,
+      "cupos": 192,
+      "VP": 133,
+      "FP": 59,
+      "FN": 105,
+      "VN": 471,
+      "precision": 0.6927083333333334,
+      "sensibilidad": 0.5588235294117647,
+      "especificidad": 0.8886792452830189,
+      "AP": 0.7235665710025885,
+      "AUC_ROC": 0.8569288092595528,
+      "MAE_cP": 0.02229788899421692,
+      "RMSE_cP": 0.027999365487463655,
+      "R2": 0.5642968416213989
+    },
+    {
+      "configuracion": "C05",
+      "semilla": 2026,
+      "epocas": 53,
+      "epoca_usada": 41,
+      "segundos": 17.155927099986002,
+      "n": 768,
+      "altos": 238,
+      "cupos": 192,
+      "VP": 139,
+      "FP": 53,
+      "FN": 99,
+      "VN": 477,
+      "precision": 0.7239583333333334,
+      "sensibilidad": 0.5840336134453782,
+      "especificidad": 0.9,
+      "AP": 0.7406331005451929,
+      "AUC_ROC": 0.8626288251149515,
+      "MAE_cP": 0.021863892674446106,
+      "RMSE_cP": 0.027517060061612874,
+      "R2": 0.5791780352592468
+    }
+  ],
+  "brechas": [
+    {
+      "configuracion": "Base",
+      "epoca": 80,
+      "MSE_ent": 0.3434096574783325,
+      "MSE_val": 0.43376585841178894
+    },
+    {
+      "configuracion": "C05",
+      "epoca": 41,
+      "MSE_ent": 0.41757091879844666,
+      "MSE_val": 0.4189508855342865
+    }
+  ],
+  "resultados": [
+    {
+      "modelo": "MLP final",
+      "n": 1536,
+      "altos": 513,
+      "cupos": 384,
+      "VP": 294,
+      "FP": 90,
+      "FN": 219,
+      "VN": 933,
+      "precision": 0.765625,
+      "sensibilidad": 0.5730994152046783,
+      "especificidad": 0.9120234604105572,
+      "AP": 0.8156697174117724,
+      "AUC_ROC": 0.8880838187572765,
+      "MAE_cP": 0.02114371955394745,
+      "RMSE_cP": 0.026823122962564196,
+      "R2": 0.639093279838562
+    },
+    {
+      "modelo": "Ridge cuadrático",
+      "n": 1536,
+      "altos": 513,
+      "cupos": 384,
+      "VP": 297,
+      "FP": 87,
+      "FN": 216,
+      "VN": 936,
+      "precision": 0.7734375,
+      "sensibilidad": 0.5789473684210527,
+      "especificidad": 0.9149560117302052,
+      "AP": 0.8206063906089722,
+      "AUC_ROC": 0.8908477340848591,
+      "MAE_cP": 0.020733623250190996,
+      "RMSE_cP": 0.02643185894143313,
+      "R2": 0.6495454399625974
+    },
+    {
+      "modelo": "MLP base",
+      "n": 1536,
+      "altos": 513,
+      "cupos": 384,
+      "VP": 292,
+      "FP": 92,
+      "FN": 221,
+      "VN": 931,
+      "precision": 0.7604166666666666,
+      "sensibilidad": 0.5692007797270955,
+      "especificidad": 0.9100684261974584,
+      "AP": 0.8055035415985996,
+      "AUC_ROC": 0.8812288133170986,
+      "MAE_cP": 0.021361107006669044,
+      "RMSE_cP": 0.027180602209867614,
+      "R2": 0.6294093132019043
+    },
+    {
+      "modelo": "Orden de llegada",
+      "n": 1536,
+      "altos": 513,
+      "cupos": 384,
+      "VP": 135,
+      "FP": 249,
+      "FN": 378,
+      "VN": 774,
+      "precision": 0.3515625,
+      "sensibilidad": 0.2631578947368421,
+      "especificidad": 0.7565982404692082,
+      "AP": null,
+      "AUC_ROC": null,
+      "MAE_cP": null,
+      "RMSE_cP": null,
+      "R2": null
+    }
+  ],
+  "maximo_aciertos": 374,
+  "intervalos": [
+    {
+      "comparacion": "MLP final menos Ridge cuadrático",
+      "total": -3,
+      "media_bloque": -0.09375,
+      "inferior": -0.3125,
+      "superior": 0.09375,
+      "gana": 3,
+      "empata": 24,
+      "pierde": 5
+    },
+    {
+      "comparacion": "MLP final menos MLP base",
+      "total": 2,
+      "media_bloque": 0.0625,
+      "inferior": -0.15625,
+      "superior": 0.28125,
+      "gana": 8,
+      "empata": 18,
+      "pierde": 6
+    }
+  ],
+  "subgrupos": [
+    {
+      "modelo": "MLP final",
+      "grupo": "Completo",
+      "n": 1380,
+      "altos": 465,
+      "VP": 274,
+      "sensibilidad": 0.589247311827957,
+      "MAE_cP": 0.02043135746914408
+    },
+    {
+      "modelo": "MLP final",
+      "grupo": "Con imputación",
+      "n": 156,
+      "altos": 48,
+      "VP": 20,
+      "sensibilidad": 0.4166666666666667,
+      "MAE_cP": 0.027445411448600965
+    },
+    {
+      "modelo": "MLP final",
+      "grupo": "Temperatura central",
+      "n": 1164,
+      "altos": 349,
+      "VP": 181,
+      "sensibilidad": 0.5186246418338109,
+      "MAE_cP": 0.021013884585829538
+    },
+    {
+      "modelo": "MLP final",
+      "grupo": "Temperatura extrema",
+      "n": 321,
+      "altos": 150,
+      "VP": 107,
+      "sensibilidad": 0.7133333333333334,
+      "MAE_cP": 0.021590491976990513
+    },
+    {
+      "modelo": "MLP final",
+      "grupo": "Temperatura sin registro",
+      "n": 51,
+      "altos": 14,
+      "VP": 6,
+      "sensibilidad": 0.42857142857142855,
+      "MAE_cP": 0.02129505707609887
+    },
+    {
+      "modelo": "Ridge cuadrático",
+      "grupo": "Completo",
+      "n": 1380,
+      "altos": 465,
+      "VP": 277,
+      "sensibilidad": 0.5956989247311828,
+      "MAE_cP": 0.020027103185508884
+    },
+    {
+      "modelo": "Ridge cuadrático",
+      "grupo": "Con imputación",
+      "n": 156,
+      "altos": 48,
+      "VP": 20,
+      "sensibilidad": 0.4166666666666667,
+      "MAE_cP": 0.02698360843776354
+    },
+    {
+      "modelo": "Ridge cuadrático",
+      "grupo": "Temperatura central",
+      "n": 1164,
+      "altos": 349,
+      "VP": 183,
+      "sensibilidad": 0.5243553008595988,
+      "MAE_cP": 0.020794395119466593
+    },
+    {
+      "modelo": "Ridge cuadrático",
+      "grupo": "Temperatura extrema",
+      "n": 321,
+      "altos": 150,
+      "VP": 107,
+      "sensibilidad": 0.7133333333333334,
+      "MAE_cP": 0.020484659866151018
+    },
+    {
+      "modelo": "Ridge cuadrático",
+      "grupo": "Temperatura sin registro",
+      "n": 51,
+      "altos": 14,
+      "VP": 7,
+      "sensibilidad": 0.5,
+      "MAE_cP": 0.020913599533329046
+    }
+  ],
+  "temperatura_P10_P90": [
+    15.174990000000001,
+    16.79731
+  ],
+  "residuos": [
+    {
+      "modelo": "MLP final",
+      "sesgo_cP": 0.000424133197342357,
+      "DE_cP": 0.026828502930703668,
+      "p05_cP": -0.04230761637687691,
+      "p95_cP": 0.04370203075408935
+    },
+    {
+      "modelo": "Ridge cuadrático",
+      "sesgo_cP": -0.0006426898848961006,
+      "DE_cP": 0.026432650072437662,
+      "p05_cP": -0.0426340415192476,
+      "p95_cP": 0.04389256502504957
+    },
+    {
+      "modelo": "MLP base",
+      "sesgo_cP": -0.00011757694222032927,
+      "DE_cP": 0.027189199540879113,
+      "p05_cP": -0.04367391400337217,
+      "p95_cP": 0.04448083219528193
+    }
+  ],
+  "importancia": [
+    {
+      "variable": "Humedad (%)",
+      "caida_AP": 0.34301858857397993,
+      "desv_est": 0.01471616894081098
+    },
+    {
+      "variable": "Dispersión (°C)",
+      "caida_AP": 0.20066539881288836,
+      "desv_est": 0.010353912216850513
+    },
+    {
+      "variable": "Temp. lecho (°C)",
+      "caida_AP": 0.06857451790312082,
+      "desv_est": 0.006946567321114116
+    },
+    {
+      "variable": "O₂ (mg/L)",
+      "caida_AP": 0.040787580666567826,
+      "desv_est": 0.00526316854489101
+    },
+    {
+      "variable": "Germinación (h)",
+      "caida_AP": 0.037634769600228844,
+      "desv_est": 0.004803806270838707
+    },
+    {
+      "variable": "CO₂ (% v/v)",
+      "caida_AP": 0.007847343521797811,
+      "desv_est": 0.0028686122823039007
+    },
+    {
+      "variable": "Remojo (h)",
+      "caida_AP": 0.006767060688931048,
+      "desv_est": 0.0037008674960135575
+    }
+  ],
+  "pdp": [
+    {
+      "variable": "Humedad (%)",
+      "valor": 42.476275,
+      "promedio_cP": 1.6222435235977173
+    },
+    {
+      "variable": "Humedad (%)",
+      "valor": 42.635138250000004,
+      "promedio_cP": 1.6178165674209595
+    },
+    {
+      "variable": "Humedad (%)",
+      "valor": 42.7940015,
+      "promedio_cP": 1.6134506464004517
+    },
+    {
+      "variable": "Humedad (%)",
+      "valor": 42.95286475,
+      "promedio_cP": 1.6091376543045044
+    },
+    {
+      "variable": "Humedad (%)",
+      "valor": 43.111728,
+      "promedio_cP": 1.604866623878479
+    },
+    {
+      "variable": "Humedad (%)",
+      "valor": 43.27059125,
+      "promedio_cP": 1.6006065607070923
+    },
+    {
+      "variable": "Humedad (%)",
+      "valor": 43.4294545,
+      "promedio_cP": 1.596348762512207
+    },
+    {
+      "variable": "Humedad (%)",
+      "valor": 43.58831775,
+      "promedio_cP": 1.5920610427856445
+    },
+    {
+      "variable": "Humedad (%)",
+      "valor": 43.747181,
+      "promedio_cP": 1.5877233743667603
+    },
+    {
+      "variable": "Humedad (%)",
+      "valor": 43.90604425,
+      "promedio_cP": 1.5833243131637573
+    },
+    {
+      "variable": "Humedad (%)",
+      "valor": 44.064907500000004,
+      "promedio_cP": 1.5788904428482056
+    },
+    {
+      "variable": "Humedad (%)",
+      "valor": 44.22377075,
+      "promedio_cP": 1.5743824243545532
+    },
+    {
+      "variable": "Humedad (%)",
+      "valor": 44.382634,
+      "promedio_cP": 1.569855809211731
+    },
+    {
+      "variable": "Humedad (%)",
+      "valor": 44.54149725,
+      "promedio_cP": 1.565332055091858
+    },
+    {
+      "variable": "Humedad (%)",
+      "valor": 44.7003605,
+      "promedio_cP": 1.5608186721801758
+    },
+    {
+      "variable": "Humedad (%)",
+      "valor": 44.85922375,
+      "promedio_cP": 1.5563358068466187
+    },
+    {
+      "variable": "Humedad (%)",
+      "valor": 45.018087,
+      "promedio_cP": 1.5519100427627563
+    },
+    {
+      "variable": "Humedad (%)",
+      "valor": 45.17695025,
+      "promedio_cP": 1.547554850578308
+    },
+    {
+      "variable": "Humedad (%)",
+      "valor": 45.3358135,
+      "promedio_cP": 1.5432802438735962
+    },
+    {
+      "variable": "Humedad (%)",
+      "valor": 45.494676749999996,
+      "promedio_cP": 1.5390843152999878
+    },
+    {
+      "variable": "Humedad (%)",
+      "valor": 45.65354,
+      "promedio_cP": 1.5349467992782593
+    },
+    {
+      "variable": "Dispersión (°C)",
+      "valor": 0.955385,
+      "promedio_cP": 1.5569143295288086
+    },
+    {
+      "variable": "Dispersión (°C)",
+      "valor": 1.02374475,
+      "promedio_cP": 1.5594679117202759
+    },
+    {
+      "variable": "Dispersión (°C)",
+      "valor": 1.0921045,
+      "promedio_cP": 1.5620622634887695
+    },
+    {
+      "variable": "Dispersión (°C)",
+      "valor": 1.16046425,
+      "promedio_cP": 1.5647001266479492
+    },
+    {
+      "variable": "Dispersión (°C)",
+      "valor": 1.228824,
+      "promedio_cP": 1.5673836469650269
+    },
+    {
+      "variable": "Dispersión (°C)",
+      "valor": 1.2971837499999999,
+      "promedio_cP": 1.5700922012329102
+    },
+    {
+      "variable": "Dispersión (°C)",
+      "valor": 1.3655434999999998,
+      "promedio_cP": 1.5728249549865723
+    },
+    {
+      "variable": "Dispersión (°C)",
+      "valor": 1.43390325,
+      "promedio_cP": 1.5755729675292969
+    },
+    {
+      "variable": "Dispersión (°C)",
+      "valor": 1.502263,
+      "promedio_cP": 1.578332781791687
+    },
+    {
+      "variable": "Dispersión (°C)",
+      "valor": 1.5706227499999998,
+      "promedio_cP": 1.581097960472107
+    },
+    {
+      "variable": "Dispersión (°C)",
+      "valor": 1.6389825,
+      "promedio_cP": 1.5838760137557983
+    },
+    {
+      "variable": "Dispersión (°C)",
+      "valor": 1.70734225,
+      "promedio_cP": 1.586661696434021
+    },
+    {
+      "variable": "Dispersión (°C)",
+      "valor": 1.775702,
+      "promedio_cP": 1.5894384384155273
+    },
+    {
+      "variable": "Dispersión (°C)",
+      "valor": 1.8440617499999998,
+      "promedio_cP": 1.5922151803970337
+    },
+    {
+      "variable": "Dispersión (°C)",
+      "valor": 1.9124214999999998,
+      "promedio_cP": 1.5949922800064087
+    },
+    {
+      "variable": "Dispersión (°C)",
+      "valor": 1.9807812499999997,
+      "promedio_cP": 1.5977507829666138
+    },
+    {
+      "variable": "Dispersión (°C)",
+      "valor": 2.0491409999999997,
+      "promedio_cP": 1.6005076169967651
+    },
+    {
+      "variable": "Dispersión (°C)",
+      "valor": 2.1175007499999996,
+      "promedio_cP": 1.6032676696777344
+    },
+    {
+      "variable": "Dispersión (°C)",
+      "valor": 2.1858604999999995,
+      "promedio_cP": 1.6060303449630737
+    },
+    {
+      "variable": "Dispersión (°C)",
+      "valor": 2.25422025,
+      "promedio_cP": 1.6088024377822876
+    },
+    {
+      "variable": "Dispersión (°C)",
+      "valor": 2.32258,
+      "promedio_cP": 1.6115835905075073
+    },
+    {
+      "variable": "Temp. lecho (°C)",
+      "valor": 14.953535,
+      "promedio_cP": 1.5924679040908813
+    },
+    {
+      "variable": "Temp. lecho (°C)",
+      "valor": 15.05788525,
+      "promedio_cP": 1.589724063873291
+    },
+    {
+      "variable": "Temp. lecho (°C)",
+      "valor": 15.162235500000001,
+      "promedio_cP": 1.5870505571365356
+    },
+    {
+      "variable": "Temp. lecho (°C)",
+      "valor": 15.26658575,
+      "promedio_cP": 1.5844696760177612
+    },
+    {
+      "variable": "Temp. lecho (°C)",
+      "valor": 15.370936,
+      "promedio_cP": 1.582051396369934
+    },
+    {
+      "variable": "Temp. lecho (°C)",
+      "valor": 15.47528625,
+      "promedio_cP": 1.579846978187561
+    },
+    {
+      "variable": "Temp. lecho (°C)",
+      "valor": 15.5796365,
+      "promedio_cP": 1.5779274702072144
+    },
+    {
+      "variable": "Temp. lecho (°C)",
+      "valor": 15.68398675,
+      "promedio_cP": 1.5763336420059204
+    },
+    {
+      "variable": "Temp. lecho (°C)",
+      "valor": 15.788337,
+      "promedio_cP": 1.5751348733901978
+    },
+    {
+      "variable": "Temp. lecho (°C)",
+      "valor": 15.89268725,
+      "promedio_cP": 1.5743612051010132
+    },
+    {
+      "variable": "Temp. lecho (°C)",
+      "valor": 15.997037500000001,
+      "promedio_cP": 1.5740480422973633
+    },
+    {
+      "variable": "Temp. lecho (°C)",
+      "valor": 16.10138775,
+      "promedio_cP": 1.5741888284683228
+    },
+    {
+      "variable": "Temp. lecho (°C)",
+      "valor": 16.205738,
+      "promedio_cP": 1.574759840965271
+    },
+    {
+      "variable": "Temp. lecho (°C)",
+      "valor": 16.31008825,
+      "promedio_cP": 1.5757488012313843
+    },
+    {
+      "variable": "Temp. lecho (°C)",
+      "valor": 16.4144385,
+      "promedio_cP": 1.5771565437316895
+    },
+    {
+      "variable": "Temp. lecho (°C)",
+      "valor": 16.51878875,
+      "promedio_cP": 1.5789457559585571
+    },
+    {
+      "variable": "Temp. lecho (°C)",
+      "valor": 16.623139000000002,
+      "promedio_cP": 1.5810846090316772
+    },
+    {
+      "variable": "Temp. lecho (°C)",
+      "valor": 16.72748925,
+      "promedio_cP": 1.5835126638412476
+    },
+    {
+      "variable": "Temp. lecho (°C)",
+      "valor": 16.8318395,
+      "promedio_cP": 1.5861793756484985
+    },
+    {
+      "variable": "Temp. lecho (°C)",
+      "valor": 16.93618975,
+      "promedio_cP": 1.5890339612960815
+    },
+    {
+      "variable": "Temp. lecho (°C)",
+      "valor": 17.04054,
+      "promedio_cP": 1.592041015625
+    }
+  ],
+  "versiones": {
+    "python": "3.14.10",
+    "keras": "3.16.0",
+    "backend": "torch",
+    "torch": "2.16.0+cpu",
+    "numpy": "2.5.5",
+    "sklearn": "1.10.0",
+    "matplotlib": "3.11.2"
+  }
+}

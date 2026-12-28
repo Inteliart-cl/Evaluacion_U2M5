@@ -1,0 +1,8 @@
+capa,tipo,salida,parametros
+densa_1,Dense,32,256
+relu_1,ReLU,32,0
+dropout_1,Dropout,32,0
+densa_2,Dense,16,528
+relu_2,ReLU,16,0
+dropout_2,Dropout,16,0
+salida,Dense,1,17
