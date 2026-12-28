@@ -1,6 +1,6 @@
 # Evaluación U2M5 de Deep Learning
 
-· Priorización de ensayos de viscosidad en malta.
+Priorización de ensayos de viscosidad en malta.
 
 El caso usa datos simulados y una regresión para ordenar los lotes. Un ensayo
 de 1,60 cP o más identifica un lote alto. La decisión consiste en priorizar 12

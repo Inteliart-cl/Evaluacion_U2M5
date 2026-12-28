@@ -105,7 +105,7 @@ def main():
     diagnostico(EVIDENCIAS, yr, predicciones)
     interpretacion(EVIDENCIAS, aportes, pdp)
     resumen = {
-        "seleccion_sha256": sha256(ficha).hexdigest(), "muestras": muestras, "auditoria": auditoria,
+        "seleccion_sha256": sha256(ficha.replace(b"\r\n", b"\n")).hexdigest(), "muestras": muestras, "auditoria": auditoria,
         "eda": tabla_eda, "correlaciones": correlaciones, "graficos_eda": graficos_eda,
         "r_humedad_germinacion": float(np.corrcoef(x_e[np.isfinite(x_e[:, 1]), 1],
                                                   x_e[np.isfinite(x_e[:, 1]), 4])[0, 1]),

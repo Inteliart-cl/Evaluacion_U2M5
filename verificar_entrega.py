@@ -163,7 +163,7 @@ def main():
     seleccion = (EVIDENCIAS / "seleccion.json").read_bytes()
     ficha = json.loads(seleccion)
     resultado = json.loads((EVIDENCIAS / "resultado.json").read_text(encoding="utf-8"))
-    exigir(sha256(seleccion).hexdigest() == resultado["seleccion_sha256"], "Huella de selección")
+    exigir(sha256(seleccion.replace(b"\r\n", b"\n")).hexdigest() == resultado["seleccion_sha256"], "Huella de selección")
     reserva = verificar_muestras(resultado)
     datos = preparar(ficha["imputacion"])
     verificar_seleccion(ficha, datos)
